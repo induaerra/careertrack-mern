@@ -82,4 +82,6 @@ I used the Code0 VS Code Extension as required. I did not blindly copy - I verif
 5. Refactoring / Cleanup - Code0 suggested cleaner component + error handling - I reviewed code, tested error case (empty company) shows validation - Cleaner code + better error messages
 
 ## Screenshots
-Add screenshots here: Dashboard, Add Job Form, MongoDB Atlas collection.
+![Dashboard](dashboard.png)
+![Add Job Form](dashboard.png)
+![MongoDB Atlas](mongodb.png)
